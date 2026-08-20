@@ -1,0 +1,12 @@
+# Compiled Java class files
+/out/
+
+# Database files
+*.db
+
+# External JAR libraries (since run.bat downloads it automatically if missing)
+/sqlite-jdbc.jar
+
+# OS metadata
+.DS_Store
+Thumbs.db
